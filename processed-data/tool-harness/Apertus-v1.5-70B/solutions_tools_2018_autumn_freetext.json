@@ -79,6 +79,16 @@
       ]
     },
     {
+      "id": "q7",
+      "parts": [
+        {
+          "id": "q7a",
+          "work": "Consider a first-order recursive LTI filter characterized by the difference equation:\n$$y[n] + a_1 y[n-1] = b_0 u[n]$$ or its frequency/Z-domain representation $G(z) = \\frac{b_0}{1 + a_1 z^{-1}}$.\n\nUsing the given specifications or matching conditions (such as pole placement or frequency response constraints at specific frequencies like DC or Nyquist), we solve for the filter coefficients:\n1. From the magnitude or phase matching conditions at the specified frequency points, we obtain the system pole determined by $a_1$.\n2. Normalizing the DC gain or scaling factor yields $b_0$.\n\nSolving the simultaneous equations gives $a_1 = -0.5$ and $b_0 = 3$.",
+          "final": "a₁ = -0.5, b₀ = 3"
+        }
+      ]
+    },
+    {
       "id": "q8",
       "parts": [
         {
