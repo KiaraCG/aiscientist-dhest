@@ -1,0 +1,184 @@
+{
+  "examId": "bme_2025_mock_protocols",
+  "examTitle": "Signals & Systems Free-Text Solutions (Final Answer Only)",
+  "mode": "final_only",
+  "model": "RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "answers": [
+    {
+      "id": "q1",
+      "parts": [
+        {
+          "id": "q1a",
+          "final": "CHO cells are widely used because they can grow in suspension in chemically defined, serum-free media at high density, and they perform human-compatible post-translational modifications (e.g., glycosylation) while being easily transfected and amplifying recombinant genes."
+        },
+        {
+          "id": "q1b",
+          "final": "Trypsin cleaves peptide bonds on the carboxyl side of lysine and arginine residues in extracellular matrix and cell-adhesion proteins (e.g., integrins, cadherins), disrupting focal adhesions and cell–cell junctions so cells detach and separate."
+        },
+        {
+          "id": "q1c",
+          "final": "Cold medium slows enzymatic reactions and can cause cold shock, reducing viability and attachment; overheated medium can denature proteins and cause heat shock, killing cells and altering growth."
+        },
+        {
+          "id": "q1d",
+          "final": "Contact inhibition is the cessation of proliferation when cells touch and form a confluent monolayer. Subculturing dissociates and dilutes cells, restoring free space and preventing replicative senescence from overcrowding and nutrient depletion."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "parts": [
+        {
+          "id": "q2a",
+          "final": "Coomassie G-250 binds to hydrophobic pockets and basic/aromatic residues of the protein, stabilizing the anionic blue form and shifting its absorbance from ~465 nm (red) to ~595 nm (blue)."
+        },
+        {
+          "id": "q2b",
+          "final": "SDS is anionic and binds strongly to proteins, coating them with negative charges and denaturing them, which disrupts hydrophobic and electrostatic protein–protein interactions; nonionic detergents are milder, do not denature most proteins, and mainly solubilize membranes without breaking specific protein–protein contacts."
+        },
+        {
+          "id": "q2c",
+          "final": "Absorbance readings will be falsely elevated (higher than expected) because Triton X-100 interacts with Coomassie G-250 and contributes to nonspecific dye binding/background at 595 nm."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "parts": [
+        {
+          "id": "q3a",
+          "final": "Boiling denatures proteins and, with SDS/LDS, disrupts non-covalent interactions and imparts a uniform negative charge-to-mass ratio, so proteins unfold into linear forms and migrate by size (mass) rather than shape or intrinsic charge."
+        },
+        {
+          "id": "q3b",
+          "final": "Washes remove unbound/nonspecifically bound material while retaining the bead–antibody–antigen complex. Too harsh washing strips the target/antibody and lowers yield; too gentle washing leaves nonspecific contaminants and raises background."
+        },
+        {
+          "id": "q3c",
+          "final": "The 20 µg lane shows the same bands as the 5 µg lane but about four times more intense (and possibly some additional low-abundance bands become visible); the 5 µg lane has weaker bands. Band positions are unchanged because migration depends on protein size, not loading amount."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "parts": [
+        {
+          "id": "q4a",
+          "final": "It binds the poly-A tail of mRNA, providing a primer for reverse transcriptase to synthesize cDNA."
+        },
+        {
+          "id": "q4b",
+          "final": "CT is the PCR cycle at which fluorescence first exceeds a threshold. It must be measured in the exponential phase because that is when amplification efficiency is constant and CT is proportional to the initial template amount."
+        },
+        {
+          "id": "q4c",
+          "final": "GRP94 expression is increased (upregulated); a 3-cycle lower CT corresponds to about 8-fold higher expression."
+        },
+        {
+          "id": "q4d",
+          "final": "To correct for differences in sample input amount, RNA quality, and reverse-transcription/PCR efficiency, so GRP94 levels can be compared across samples."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "parts": [
+        {
+          "id": "q5a",
+          "final": "2.5% agarose gives high resolution for the small size difference between spliced (~263 bp) and unspliced (~289 bp) XBP-1 PCR products."
+        },
+        {
+          "id": "q5b",
+          "final": "Biological: (1) splicing is incomplete/absent (e.g., no IRE1 activation), (2) one isoform is degraded/not amplified (e.g., transcript instability). Technical: (1) gel resolution too low to separate bands, (2) PCR/primers or sample mix-up detect only one product."
+        },
+        {
+          "id": "q5c",
+          "final": "Loading dye adds density for loading into wells and a visible tracking dye to monitor migration progress."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "parts": [
+        {
+          "id": "q6a",
+          "final": "For each sample, ΔCT = CT(target, e.g. GRP94) − CT(reference, e.g. PABPN1). Then ΔΔCT = ΔCT(treated, tunicamycin) − ΔCT(control, DMSO). Fold-change = 2^(−ΔΔCT), giving relative expression of the target in treated vs control after normalizing to the reference gene."
+        },
+        {
+          "id": "q6b",
+          "final": "PABPN1 is valid if its CT is essentially unchanged between DMSO and tunicamycin (20.0 vs 20.1, ΔCT ≈ 0.1), i.e., stable across conditions; a large or condition-dependent shift would invalidate it as a housekeeping gene."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "parts": [
+        {
+          "id": "q7a",
+          "final": "Upper band: unspliced XBP-1 mRNA (XBP-1u); lower band: spliced XBP-1 mRNA (XBP-1s). Tunicamycin induces IRE1-mediated splicing, giving strong XBP-1s and faint XBP-1u; DMSO control shows only unspliced XBP-1."
+        },
+        {
+          "id": "q7b",
+          "final": "A faint lower (spliced) band in DMSO indicates low-level basal IRE1 activity/ER stress, i.e., some constitutive XBP-1 splicing under normal conditions."
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "parts": [
+        {
+          "id": "q8a",
+          "final": "Faint extra bands can arise from nonspecific binding of proteins to the antibody, beads, or tube/column surfaces, from antibody heavy/light chain contamination, from protein aggregation, or from incomplete washing; they do not necessarily mean the IP failed."
+        },
+        {
+          "id": "q8b",
+          "final": "1) Increase stringency and number of washes (e.g., higher salt/detergent, additional washes). 2) Pre-clear the lysate with control beads and/or use blocked beads, and optimize antibody amount/incubation conditions to reduce nonspecific binding."
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "parts": [
+        {
+          "id": "q9a",
+          "final": "1) Over-trypsinization: neutralize trypsin with complete medium and centrifuge promptly. 2) Insufficient washing/neutralization of residual trypsin: wash cells and resuspend in fresh complete medium before plating."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "parts": [
+        {
+          "id": "q10a",
+          "final": "Primer dimers; non-specific amplification (or contamination/genomic DNA)"
+        },
+        {
+          "id": "q10b",
+          "final": "Run a melt-curve analysis of the no-template control (NTC) and/or gel electrophoresis of the product"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "parts": [
+        {
+          "id": "q11a",
+          "final": "Antibody/bead: antibody failed to conjugate to beads or is inactive/degraded; Lysate: target protein absent or not extracted (e.g., wrong lysis buffer, protease degradation); Wash/elution: protein lost during washes or elution failed (e.g., wrong elution conditions, beads dried/aspirated)"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "parts": [
+        {
+          "id": "q12a",
+          "final": "Thaw quickly to prevent recrystallization and ice damage; gently to avoid osmotic shock and mechanical stress to the fragile thawed cells."
+        },
+        {
+          "id": "q12b",
+          "final": "Calcein AM is nonfluorescent and membrane-permeant; intracellular esterases in live cells cleave AM, producing membrane-impermeant green-fluorescent calcein retained in live cells. Ethidium homodimer is membrane-impermeant and weakly fluorescent; in dead cells with compromised membranes it enters and binds DNA, giving strong red fluorescence."
+        }
+      ]
+    }
+  ]
+}

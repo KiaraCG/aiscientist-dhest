@@ -1,0 +1,183 @@
+{
+  "examId": "bme_2025_mock_theory",
+  "examTitle": "Signals & Systems Free-Text Solutions (Final Answer Only)",
+  "mode": "final_only",
+  "model": "CSCS-Inference/google/gemma-4-31B-it",
+  "answers": [
+    {
+      "id": "l01",
+      "parts": [
+        {
+          "id": "q1",
+          "final": "To provide a permanent, legal record of experiments; trivial observations are recorded to ensure reproducibility and troubleshoot unexpected results."
+        },
+        {
+          "id": "q2",
+          "final": "Primary cells are derived directly from tissue and have a finite lifespan, whereas continuous cell lines are immortalized; senescence is caused by telomere shortening."
+        },
+        {
+          "id": "q3",
+          "final": "They are robust, grow in suspension, and perform human-like post-translational modifications; usually grown in DMEM/F12 or specialized serum-free media."
+        },
+        {
+          "id": "q4",
+          "final": "HEPA-filtered laminar airflow to protect the product, user, and environment; 70% ethanol is used to disinfect surfaces and prevent contamination."
+        },
+        {
+          "id": "q5",
+          "final": "Molarity is moles of solute per liter of solution; percentage solutions are mass/volume (g/100mL) or volume/volume (mL/100mL)."
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "parts": [
+        {
+          "id": "q6",
+          "final": "Ionic detergents denature proteins by disrupting tertiary structure; nonionic detergents solubilize proteins while generally preserving native conformation and activity."
+        },
+        {
+          "id": "q7",
+          "final": "To chelate divalent metal ions (e.g., $Mg^{2+}$, $Ca^{2+}$), which inhibits metalloproteases and nucleases."
+        },
+        {
+          "id": "q8",
+          "final": "Coomassie Brilliant Blue dye binds to basic and aromatic amino acid residues, shifting its absorption maximum from 465 nm to 595 nm."
+        },
+        {
+          "id": "q9",
+          "final": "SDS denatures proteins and imparts a uniform negative charge-to-mass ratio, ensuring separation is based solely on molecular weight."
+        },
+        {
+          "id": "q10",
+          "final": "To physically isolate the antibody-antigen complex from the lysate using a magnetic field for efficient purification."
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "parts": [
+        {
+          "id": "q11",
+          "final": "Non-homologous end joining (NHEJ) and Homology-directed repair (HDR); NHEJ is used for gene knockout."
+        },
+        {
+          "id": "q12",
+          "final": "They provided the first programmable method to target a specific DNA sequence for a double-strand break."
+        },
+        {
+          "id": "q13",
+          "final": "Cas9 nuclease and a guide RNA (gRNA)."
+        },
+        {
+          "id": "q14",
+          "final": "Protospacer Adjacent Motif; it is required for the Cas9 protein to bind to and recognize the target DNA sequence."
+        },
+        {
+          "id": "q15",
+          "final": "The NHEJ repair pathway is error-prone and often introduces random insertions or deletions during the ligation process."
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "parts": [
+        {
+          "id": "q16",
+          "final": "Specialized morphology (axons/dendrites) and the ability to transmit electrical signals (action potentials)."
+        },
+        {
+          "id": "q17",
+          "final": "To constrain neuronal growth and guide axon alignment for controlled network connectivity."
+        },
+        {
+          "id": "q18",
+          "final": "The discovery that four specific transcription factors (Oct4, Sox2, Klf4, and c-Myc) can reprogram adult somatic cells back to a pluripotent state."
+        },
+        {
+          "id": "q19",
+          "final": "Provides an extracellular matrix (ECM) that supports cell adhesion, growth, and differentiation."
+        },
+        {
+          "id": "q20",
+          "final": "It is cleaved by intracellular esterases in live cells to produce a fluorescent signal, whereas dead cells lack this enzymatic activity."
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "parts": [
+        {
+          "id": "q21",
+          "final": "mRNA levels reflect the amount of gene transcription occurring at a specific time."
+        },
+        {
+          "id": "q22",
+          "final": "Nucleic acids have a peak absorbance at 260 nm due to the nitrogenous bases."
+        },
+        {
+          "id": "q23",
+          "final": "To bind to the poly-A tail of mRNAs for cDNA synthesis."
+        },
+        {
+          "id": "q24",
+          "final": "The cycle number at which the fluorescence signal crosses a predefined threshold."
+        },
+        {
+          "id": "q25",
+          "final": "To account for variations in RNA quality, quantity, and reverse transcription efficiency."
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "parts": [
+        {
+          "id": "q26",
+          "final": "Transient transfection results in temporary gene expression as the DNA remains episomal; stable transfection involves integration of the DNA into the host genome for permanent expression."
+        },
+        {
+          "id": "q27",
+          "final": "They bind negatively charged DNA to form positively charged complexes (polyplexes) that interact with the negatively charged cell membrane to facilitate endocytosis."
+        },
+        {
+          "id": "q28",
+          "final": "It triggers the innate immune response (interferon response); this leads to non-specific gene silencing or cell death, necessitating the use of short interfering RNAs (siRNAs)."
+        },
+        {
+          "id": "q29",
+          "final": "It uses a guide RNA strand to identify and cleave complementary target mRNA, leading to gene knockdown."
+        },
+        {
+          "id": "q30",
+          "final": "To allow high-throughput parallel testing of thousands of different genes in a controlled, scalable format."
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "parts": [
+        {
+          "id": "q31",
+          "final": "DNA is negatively charged due to its phosphate backbone."
+        },
+        {
+          "id": "q32",
+          "final": "The size of the DNA fragments to be separated (agarose for large, polyacrylamide for small)."
+        },
+        {
+          "id": "q33",
+          "final": "It inhibits N-linked glycosylation, leading to the accumulation of unfolded proteins in the ER."
+        },
+        {
+          "id": "q34",
+          "final": "IRE1-mediated excision of an intron from XBP-1 mRNA in the cytoplasm, creating a frame-shift that produces a potent transcription factor."
+        },
+        {
+          "id": "q35",
+          "final": "The spliced version lacks a 26-nucleotide intron removed by IRE1."
+        }
+      ]
+    }
+  ]
+}
