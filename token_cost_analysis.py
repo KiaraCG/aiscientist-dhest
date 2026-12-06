@@ -27,7 +27,7 @@ MODEL_CONFIG: dict[str, dict[str, Any]] = {
 }
 
 # Directory containing your JSON output files
-OUTPUT_DIR = Path("./outputs")
+OUTPUT_DIR = Path("./processed-data/baseline")
 
 
 def infer_model_name(file_path: Path, payload: Any) -> str | None:
