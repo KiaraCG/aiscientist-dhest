@@ -4,6 +4,13 @@ from typing import Any
 import pandas as pd
 from transformers import AutoTokenizer
 
+MODEL_ID = {
+    "CSCS-Inference/swiss-ai/Apertus-v1.5-70B": "Apertus-v1.5-70B",
+    "RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017": "DeepSeek",
+    "CSCS-Inference/google/gemma-4-31B-it": "Gemma-4",
+    "SwissAI-Research/Qwen/Qwen3.8-27B": "Qwen3.8-27B",
+}
+
 # 1. Configure your 4 models:
 #    - hf_repo: Hugging Face tokenizer repo ID (update if your cluster uses local paths)
 #    - output_cost_per_1m: Imputed rate per 1M output tokens (e.g., CHF or USD)
@@ -31,15 +38,18 @@ OUTPUT_DIR = Path("./processed-data/reason-then-answer")
 
 
 def infer_model_name(file_path: Path, payload: Any) -> str | None:
-    """Match a JSON file to one of the 4 configured models via payload fields or file path."""
+    """Match a JSON file to a configured model via payload fields or file/folder path."""
     path_str = str(file_path).lower()
     payload_str = ""
     if isinstance(payload, dict):
         payload_str = str(payload.get("model", "")).lower()
 
     for model_key in MODEL_CONFIG:
-        short_name = model_key.split("/")[-1].lower()
-        if short_name in payload_str or short_name in path_str:
+        candidates = [model_key.split("/")[-1].lower()]
+        if model_key in MODEL_ID:
+            candidates.append(MODEL_ID[model_key].lower())
+
+        if any(c in payload_str or c in path_str for c in candidates):
             return model_key
     return None
 
