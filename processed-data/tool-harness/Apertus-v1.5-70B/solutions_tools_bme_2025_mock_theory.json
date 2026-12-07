@@ -1,0 +1,217 @@
+{
+  "examId": "bme_2025_mock_theory",
+  "examTitle": "Signals & Systems Free-Text Solutions (Tool Harness)",
+  "model": "CSCS-Inference/swiss-ai/Apertus-v1.5-70B",
+  "answers": [
+    {
+      "id": "l01",
+      "parts": [
+        {
+          "id": "q1",
+          "work": "The primary goal of a laboratory notebook is to provide a permanent, chronological record of all experimental work, observations, and results. It serves as legal documentation, allows reproducibility of experiments, enables troubleshooting, and provides a reference for future work. Even trivial observations must be recorded because they may later prove significant, help identify patterns or anomalies, and provide context for interpreting more important findings. Omitting seemingly minor details can lead to gaps in understanding or reproducibility issues later.",
+          "final": "The primary goal of a laboratory notebook is to provide a permanent, chronological record of all experimental work for reproducibility, legal documentation, and troubleshooting. Trivial observations must be recorded because they may later prove significant or provide essential context for interpreting experimental results."
+        },
+        {
+          "id": "q2",
+          "work": "Primary cells are cells directly isolated from an organism and have a limited lifespan in culture (finite number of divisions before senescence). Continuous cell lines are immortalized cell populations that can divide indefinitely due to genetic modifications or viral integration. Primary cells enter senescence due to telomere shortening with each cell division, which eventually triggers a DNA damage response that halts cell proliferation.",
+          "final": "Primary cells are directly isolated from an organism and have a finite lifespan due to telomere shortening, while continuous cell lines are immortalized and can divide indefinitely. Primary cells enter senescence because telomeres shorten with each division, eventually triggering a DNA damage response that stops cell proliferation."
+        },
+        {
+          "id": "q3",
+          "work": "CHO (Chinese Hamster Ovary) cells are widely used in biotechnology because they can be genetically engineered to produce large quantities of recombinant proteins, they grow well in suspension cultures, and they secrete proteins into the culture medium efficiently. They are typically grown in a serum-free medium such as Ham's F-12 or RPMI 1640, often supplemented with growth factors and insulin.",
+          "final": "CHO cells are widely used in biotechnology because they can be genetically modified to produce large amounts of recombinant proteins and grow well in suspension cultures. They are usually grown in a serum-free medium such as Ham's F-12 or RPMI 1640."
+        },
+        {
+          "id": "q4",
+          "work": "A Biosafety Cabinet Class II is designed to protect the user, the environment, and the sample from contamination. It provides inward and downward laminar airflow, HEPA filtration of both exhaust and supply air, and a work surface that acts as a barrier. Materials must be sprayed with 70% ethanol before entering because ethanol is an effective disinfectant that kills microorganisms on surfaces, preventing contamination of the sterile work environment inside the cabinet.",
+          "final": "A Biosafety Cabinet Class II protects the user, environment, and sample through HEPA-filtered laminar airflow and a work surface barrier. Materials are sprayed with 70% ethanol before entry because ethanol effectively disinfects surfaces, preventing contamination of the sterile cabinet environment."
+        },
+        {
+          "id": "q5",
+          "work": "Molarity (M) is defined as the number of moles of solute per liter of solution (mol/L). Percentage solutions, such as w/v (weight/volume) or v/v (volume/volume), express concentration as the mass or volume of solute per mass or volume of solution, respectively. Molarity is a mass/volume concentration based on moles, while percentage solutions are based on mass or volume ratios without reference to molecular weight. For example, a 1 M solution of NaCl contains 58.44 g/L, while a 1% w/v solution contains 1 g/100 mL = 10 g/L.",
+          "final": "Molarity is moles of solute per liter of solution (mol/L), while percentage solutions (w/v or v/v) express concentration as mass or volume of solute per mass or volume of solution, respectively. Molarity is based on moles and molecular weight, whereas percentage solutions are based on mass or volume ratios without reference to molecular weight."
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "parts": [
+        {
+          "id": "q6",
+          "work": "Ionic detergents (such as SDS, Triton X-100) have charged headgroups that interact with proteins through electrostatic interactions. They are effective at solubilizing membrane proteins and disrupting protein-protein interactions because the charged groups can compete with native binding partners. Nonionic detergents (such as Triton X-100, NP-40) have uncharged, hydrophobic headgroups that interact with proteins through hydrophobic interactions. They are gentler and often used to preserve protein structure and function, making them suitable for isolating soluble proteins without denaturing them. The key functional difference is that ionic detergents disrupt protein-protein and protein-lipid interactions more aggressively due to their charged nature, while nonionic detergents solubilize proteins more gently through hydrophobic interactions.",
+          "final": "Ionic detergents disrupt protein-protein and protein-lipid interactions through electrostatic interactions, while nonionic detergents solubilize proteins more gently through hydrophobic interactions, often preserving protein structure and function."
+        },
+        {
+          "id": "q7",
+          "work": "EDTA (Ethylenediaminetetraacetic acid) is included in whole-cell lysis buffers because it chelates metal ions (such as Mg²⁺, Ca²⁺). These metal ions are essential cofactors for many enzymes involved in cellular processes, including proteases that could degrade proteins during lysis. By chelating these ions, EDTA inhibits protease activity, preventing protein degradation and ensuring that the proteins remain intact and functional for downstream analysis.",
+          "final": "EDTA is included to chelate metal ions that act as cofactors for proteases, thereby inhibiting protease activity and preventing protein degradation during cell lysis."
+        },
+        {
+          "id": "q8",
+          "work": "The Bradford assay detects proteins by utilizing Coomassie Brilliant Blue G-250 dye. When added to a sample containing protein, the dye binds to basic amino acid residues (such as arginine and lysine) in the protein. This binding causes a shift in the dye's absorption spectrum, typically from 465 nm to 595 nm. The intensity of the color change is proportional to the amount of protein present in the sample. By measuring the absorbance at 595 nm and comparing it to a standard curve generated with known protein concentrations, the amount of protein in the sample can be determined.",
+          "final": "The Bradford assay detects proteins by measuring the color change of Coomassie Brilliant Blue G-250 dye upon binding to basic amino acid residues in proteins, with absorbance at 595 nm proportional to protein concentration."
+        },
+        {
+          "id": "q9",
+          "work": "In SDS-PAGE, SDS (sodium dodecyl sulfate) acts as a strong anionic detergent that denatures proteins by disrupting their native secondary, tertiary, and quaternary structures. SDS binds to proteins in a uniform ratio (approximately one SDS molecule per 2 amino acids), coating the proteins with a negative charge. This results in all proteins having a similar charge-to-mass ratio, regardless of their original structure or charge. During electrophoresis, proteins migrate through the polyacrylamide gel based on their molecular weight (mass), as smaller proteins move faster than larger ones through the gel matrix. Thus, SDS enables size-based separation of proteins.",
+          "final": "SDS denatures proteins by coating them uniformly with negative charges, giving all proteins a similar charge-to-mass ratio, which allows size-based separation during SDS-PAGE electrophoresis."
+        },
+        {
+          "id": "q10",
+          "work": "During immunoprecipitation, an antibody specific to the target protein is used to selectively bind and isolate that protein from a complex mixture. However, antibodies themselves are large molecules and difficult to handle directly. Streptavidin-coated magnetic beads provide a convenient platform for immobilizing the antibody. Streptavidin has a very high affinity for biotin, so if the antibody is conjugated to biotin (or if a biotinylated secondary antibody is used), it can be immobilized on the streptavidin-coated beads. This allows for easy separation of the protein-antibody-bead complex from the rest of the sample using a magnet, while the target protein remains bound to the antibody on the beads.",
+          "final": "An antibody bound to streptavidin-coated magnetic beads is used to selectively capture the target protein via the antibody-antigen interaction, with the beads enabling easy magnetic separation of the protein complex from the sample."
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "parts": [
+        {
+          "id": "q11",
+          "work": "In mammalian cells, the two major natural DNA repair pathways that respond to double-strand breaks are Non-Homologous End Joining (NHEJ) and Homology-Directed Repair (HDR). NHEJ is typically used for gene knockout because it is the more error-prone pathway that often results in insertions or deletions at the break site, effectively disrupting gene function. HDR is more accurate but requires a template for repair, making it less suitable for simple gene disruption.",
+          "final": "The two major natural DNA repair pathways are Non-Homologous End Joining (NHEJ) and Homology-Directed Repair (HDR). Gene knockout is typically achieved using NHEJ."
+        },
+        {
+          "id": "q12",
+          "work": "Zinc-finger nucleases (ZFNs) were considered an early breakthrough for targeted genome editing because they were the first programmable nucleases that could be designed to recognize specific DNA sequences. Unlike earlier methods that relied on random integration or less specific nucleases, ZFNs allowed researchers to target double-strand breaks at precise genomic locations, enabling site-specific genome modifications. This programmability was a significant advancement toward precise genome editing before the discovery of CRISPR-Cas9.",
+          "final": "Zinc-finger nucleases were an early breakthrough because they were the first programmable nucleases that could be designed to recognize and cut specific DNA sequences, enabling site-specific genome editing."
+        },
+        {
+          "id": "q13",
+          "work": "CRISPR–Cas9 genome editing in mammalian cells requires two main components: (1) the Cas9 nuclease protein, which creates the double-strand break, and (2) a guide RNA (gRNA) that directs the Cas9 to the specific genomic target site through complementary base pairing with the DNA. The gRNA consists of a scaffold sequence and a ~20-nucleotide spacer sequence that determines the target location.",
+          "final": "The two components required are the Cas9 nuclease protein and a guide RNA (gRNA)."
+        },
+        {
+          "id": "q14",
+          "work": "A PAM (Protospacer Adjacent Motif) sequence is a short DNA sequence located immediately adjacent to the target sequence recognized by the guide RNA. For the commonly used Streptococcus pyogenes Cas9, the PAM sequence is \"NGG\" (where N can be any nucleotide). The PAM is essential for Cas9 activity because it serves as a recognition signal that ensures Cas9 only cuts at specific sites that have this motif, preventing off-target cleavage at other genomic locations. Without the correct PAM, Cas9 will not bind or cleave the DNA.",
+          "final": "A PAM sequence is a short DNA motif adjacent to the target site (e.g., \"NGG\" for SpCas9) that Cas9 recognizes to ensure specificity. It is essential because it prevents Cas9 from cutting at non-target sites."
+        },
+        {
+          "id": "q15",
+          "work": "Cas9-induced double-strand breaks often result in small deletions (indels) because mammalian cells primarily use the Non-Homologous End Joining (NHEJ) pathway to repair these breaks. NHEJ is an error-prone repair mechanism that directly rejoins the broken DNA ends without using a template, leading to insertions or deletions of nucleotides at the break site. Since NHEJ is the dominant repair pathway in many cell types, it frequently causes gene disruption through indels rather than precise repair.",
+          "final": "Cas9-induced double-strand breaks often result in small deletions (indels) because the primary repair pathway in mammalian cells, Non-Homologous End Joining (NHEJ), is error-prone and frequently introduces insertions or deletions at the break site."
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "parts": [
+        {
+          "id": "q16",
+          "work": "Neurons are distinguished from most other cell types by their unique structure and function. Structurally, neurons have specialized projections called dendrites (which receive signals), a cell body (soma) that contains the nucleus, and an axon (which transmits electrical impulses away from the cell body). Functionally, neurons are specialized for transmitting information through electrical and chemical signals called action potentials and neurotransmitters. Unlike most other cells, neurons form complex networks and communicate with each other through synapses. Most other cell types lack these specialized structures and functions.",
+          "final": "Neurons are distinguished by their specialized structures (dendrites, axon, soma) and their function of transmitting information through electrical and chemical signals via synapses."
+        },
+        {
+          "id": "q17",
+          "work": "Seeding neurons into PDMS (polydimethylsiloxane) microstructures serves several purposes. PDMS is a biocompatible, transparent, and flexible polymer that can be molded into precise microfabricated structures. These microstructures can create defined environments that mimic aspects of the brain's architecture, such as guiding neuronal growth along specific pathways, creating barriers to study cell-cell interactions, or organizing cells into specific patterns for better visualization and analysis. This approach allows researchers to study neuronal behavior in a controlled, three-dimensional environment that better represents the complexity of neural tissue compared to traditional two-dimensional cultures.",
+          "final": "Seeding neurons into PDMS microstructures creates a controlled, three-dimensional environment that mimics aspects of neural tissue architecture, allowing for better study of neuronal behavior, growth patterns, and cell-cell interactions."
+        },
+        {
+          "id": "q18",
+          "work": "Shinya Yamanaka made the key discovery that a small set of transcription factors (specifically Oct4, Sox2, Klf4, and c-Myc, often abbreviated as OSKM) could reprogram adult somatic cells (like skin or blood cells) back into a pluripotent state. This reprogramming process converts mature, differentiated cells into induced pluripotent stem cells (iPSCs), which have the ability to differentiate into any cell type in the body, including neurons. This breakthrough bypassed the ethical concerns associated with embryonic stem cells and revolutionized stem cell research.",
+          "final": "Shinya Yamanaka discovered that introducing a specific set of four transcription factors (Oct4, Sox2, Klf4, and c-Myc) into adult somatic cells can reprogram them into induced pluripotent stem cells (iPSCs)."
+        },
+        {
+          "id": "q19",
+          "work": "Matrigel is a protein mixture that mimics the extracellular matrix (ECM) found in the brain and other tissues. In iNeuron culture, Matrigel serves several important roles: it provides a three-dimensional scaffold that supports cell adhesion, growth, and differentiation; it contains growth factors and other bioactive molecules that promote neuronal development; it helps maintain the structural integrity of the culture; and it creates a more physiologically relevant environment compared to traditional two-dimensional cultures on plastic surfaces. This leads to better differentiation and maturation of induced neurons.",
+          "final": "Matrigel provides a three-dimensional extracellular matrix-like environment that supports neuronal adhesion, growth, differentiation, and maturation by mimicking the brain's natural ECM and containing bioactive factors."
+        },
+        {
+          "id": "q20",
+          "work": "Calcein AM is a cell-permeant fluorescent dye that is converted to its fluorescent form (Calcein) inside live cells by intracellular esterases. Live cells actively metabolize and maintain their membrane integrity, allowing Calcein AM to enter and be converted to the fluorescent product. Dead or dying cells lose membrane integrity and metabolic activity, preventing the dye from entering or being converted. When observed under fluorescence microscopy, live cells appear fluorescent (typically green), while dead cells remain non-fluorescent. This differential staining allows researchers to visually distinguish between live and dead cells in a culture.",
+          "final": "Calcein AM enters live cells and is converted to a fluorescent compound by intracellular esterases, making live cells fluorescent. Dead cells cannot take up the dye or undergo this conversion, so they remain non-fluorescent, allowing live cells to be distinguished from dead cells based on fluorescence."
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "parts": [
+        {
+          "id": "q21",
+          "work": "mRNA (messenger RNA) is the direct product of transcription from DNA. The amount of mRNA present in a cell reflects how actively a gene is being transcribed. Since mRNA is translated into protein, measuring mRNA levels provides an indirect but reliable proxy for protein production and thus gene expression levels. This is useful because it's faster and less destructive than directly measuring protein levels.",
+          "final": "Quantifying mRNA levels is a useful proxy for gene expression because mRNA is the direct product of transcription and its abundance correlates with the rate of gene expression and subsequent protein production."
+        },
+        {
+          "id": "q22",
+          "work": "Nucleic acids (DNA and RNA) have distinct absorption properties at specific wavelengths. At 260 nm, nucleic acids exhibit maximum absorption due to their aromatic bases (purines and pyrimidines). The absorbance at 260 nm is proportional to the concentration of nucleic acids in solution, allowing for quantification using Beer-Lambert law. This makes Nanodrop a convenient tool for quickly measuring nucleic acid concentration in a sample.",
+          "final": "Nanodrop absorbance at 260 nm is used to quantify nucleic acids because nucleic acids have maximum absorption at this wavelength, and the absorbance is directly proportional to their concentration in solution."
+        },
+        {
+          "id": "q23",
+          "work": "During reverse transcription, the enzyme reverse transcriptase converts RNA into complementary DNA (cDNA). A poly-T primer is added to the reaction because mRNA molecules typically have a poly-A tail at their 3' end. The poly-T primer binds specifically to this poly-A tail, providing a defined starting point for reverse transcription and ensuring that cDNA synthesis begins at the correct end of the mRNA transcript. This improves the specificity and efficiency of cDNA synthesis.",
+          "final": "A poly-T primer is used during reverse transcription to bind specifically to the poly-A tail of mRNA, providing a defined starting point for cDNA synthesis and ensuring specificity and efficiency."
+        },
+        {
+          "id": "q24",
+          "work": "The cycle threshold (CT) in qPCR is defined as the number of cycles required for the fluorescence signal of the PCR amplicon to cross the threshold level above the background noise. It is inversely related to the initial amount of target nucleic acid in the sample: a lower CT value indicates a higher initial concentration of the target gene, while a higher CT value indicates a lower initial concentration. CT values are used to calculate relative gene expression levels between samples.",
+          "final": "The cycle threshold (CT) in qPCR is the number of cycles required for the fluorescence signal to exceed the background threshold, and it is inversely proportional to the initial concentration of the target nucleic acid."
+        },
+        {
+          "id": "q25",
+          "work": "Expression levels of a target gene must be normalized to a housekeeping gene because the expression of housekeeping genes (e.g., GAPDH, β-actin) is relatively constant across different experimental conditions and cell types. Without normalization, variations in sample preparation, RNA extraction efficiency, or cell viability could confound the results. By comparing the expression of the target gene to that of a stable housekeeping gene, researchers can account for these technical and biological variations and obtain a more accurate measure of relative gene expression.",
+          "final": "Expression levels of a target gene must be normalized to a housekeeping gene because housekeeping genes have stable expression levels across samples, allowing researchers to account for variations in sample preparation and cell conditions when measuring relative gene expression."
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "parts": [
+        {
+          "id": "q26",
+          "work": "Transient transfection refers to the temporary expression of foreign DNA in cells. The transfected DNA is present in the cells for a limited time (hours to days) and is not integrated into the host genome. This allows researchers to study the immediate effects of gene expression without permanent genetic modification. Stable transfection, on the other hand, results in the permanent integration of the transfected DNA into the host genome, leading to sustained expression of the introduced gene in subsequent cell divisions. Stable transfection typically requires selection markers to identify successfully transfected cells and is used when long-term expression is needed.",
+          "final": "Transient transfection is temporary (foreign DNA is not integrated into the host genome and is expressed only briefly), while stable transfection results in permanent integration of the foreign DNA into the host genome, leading to sustained expression across cell divisions."
+        },
+        {
+          "id": "q27",
+          "work": "Cationic polymers like polyethylenimine (PEI) have positively charged groups that interact electrostatically with the negatively charged phosphate backbone of DNA or RNA. This complexation neutralizes the repulsive forces between negatively charged nucleic acids, allowing them to condense into smaller, more compact structures. These complexes can then interact with cell membranes and facilitate endocytosis or direct uptake into the cell. The positive charge also helps overcome the negative charge of the cell membrane and the extracellular matrix, enhancing cellular uptake of the nucleic acid cargo.",
+          "final": "Cationic polymers enable chemical transfection by forming stable, condensed complexes with negatively charged nucleic acids (DNA/RNA) through electrostatic interactions, neutralizing repulsion between nucleic acid strands, and facilitating cellular uptake by overcoming membrane charge barriers."
+        },
+        {
+          "id": "q28",
+          "work": "Long double-stranded RNA (dsRNA) triggers the innate immune response in mammalian cells, specifically the interferon pathway. The presence of dsRNA is recognized as a viral infection signal by pattern recognition receptors (PRRs) such as Toll-like receptors (TLRs) and RIG-I-like receptors (RLRs). This activation leads to the production of interferons and other inflammatory cytokines, which can cause cell stress, apoptosis, or growth inhibition. In RNAi experiments, this toxicity limits the use of long dsRNA; instead, shorter dsRNA fragments (siRNA) or single-stranded RNA (shRNA) are used to avoid triggering the immune response while still enabling RNA interference.",
+          "final": "Long dsRNA is toxic to mammalian cells because it triggers the innate immune response (interferon pathway), leading to cell stress or death. This limits its use in RNAi; instead, shorter RNA fragments (siRNA/shRNA) are used to avoid immune activation while still enabling RNA interference."
+        },
+        {
+          "id": "q29",
+          "work": "The RNA-induced silencing complex (RISC) is the functional core of the RNAi machinery. It is a ribonucleoprotein complex composed of one of the small RNA guides (siRNA or miRNA) and the Argonaute protein. RISC uses the guide RNA to recognize and bind complementary mRNA sequences through base pairing. Once bound, RISC catalyzes cleavage of the target mRNA or represses its translation, effectively silencing gene expression. Thus, RISC mediates the specificity and catalytic activity of RNAi.",
+          "final": "The RISC complex uses guide RNA (siRNA or miRNA) to identify and bind complementary mRNA, then cleaves or represses the target mRNA, thereby silencing gene expression."
+        },
+        {
+          "id": "q30",
+          "work": "Genome-wide RNAi screens aim to test the function of thousands of genes simultaneously by depleting each gene with siRNA and measuring the resulting phenotype (e.g., cell viability, protein expression). Multi-well plates allow parallel screening of many samples (each well representing a different siRNA targeting a specific gene), enabling high-throughput analysis of gene function across a large number of conditions. This format is essential for handling the scale and complexity of genome-wide studies.",
+          "final": "Genome-wide RNAi screens are performed in multi-well plates to enable high-throughput, parallel screening of thousands of genes by testing one siRNA per well, allowing simultaneous phenotypic analysis across a large number of experimental conditions."
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "parts": [
+        {
+          "id": "q31",
+          "work": "DNA molecules carry a negative charge due to the phosphate backbone of their nucleotides. When placed in an electric field, these negatively charged DNA molecules experience a force in the direction opposite to the field (i.e., toward the positive electrode). This force causes the DNA to move through the gel matrix. The rate of migration depends on the size and shape of the DNA molecule, as smaller or more compact molecules can navigate the gel pores more easily than larger ones. This principle is the basis for gel electrophoresis used to separate DNA fragments by size.",
+          "final": "DNA migrates in an electric field because it carries a negative charge due to its phosphate backbone, and thus experiences a force toward the positive electrode, with migration rate dependent on size and shape."
+        },
+        {
+          "id": "q32",
+          "work": "The choice between agarose and polyacrylamide gels depends on the size range of DNA fragments to be separated. Agarose gels are used for separating larger DNA fragments (typically greater than ~100 base pairs) because they have larger pore sizes. Polyacrylamide gels, especially when prepared with a higher acrylamide concentration, have smaller pore sizes and are used for resolving smaller DNA fragments (typically less than ~1000 base pairs) with higher resolution. Additionally, polyacrylamide gels are often used for denaturing nucleic acids (e.g., in PAGE), while agarose gels are commonly used for native or partially denatured DNA.",
+          "final": "The choice depends on the size of DNA fragments: agarose gels are used for larger fragments due to larger pores, while polyacrylamide gels provide higher resolution for smaller fragments due to smaller pores."
+        },
+        {
+          "id": "q33",
+          "work": "Tunicamycin is an antibiotic that inhibits the addition of N-linked glycosylation to proteins in the endoplasmic reticulum (ER). By blocking this critical post-translational modification, tunicamycin causes misfolded or unfolded proteins to accumulate in the ER. This accumulation triggers the unfolded protein response (UPR), a stress response pathway that attempts to restore ER homeostasis. If the stress is not resolved, it leads to ER stress, which can result in cell dysfunction or apoptosis.",
+          "final": "Tunicamycin inhibits N-linked glycosylation in the ER, leading to protein misfolding and accumulation, which induces ER stress via the unfolded protein response."
+        },
+        {
+          "id": "q34",
+          "work": "Unconventional cytoplasmic splicing of XBP-1 refers to the alternative splicing of the X-box binding protein 1 mRNA that occurs in the cytoplasm rather than the nucleus. Normally, XBP-1 mRNA contains a 26-nucleotide intron that is removed by nuclear splicing to produce the active, spliced form. However, under conditions of ER stress, the mRNA is retained in the cytoplasm and undergoes unconventional splicing by the endonuclease IRE1, which removes the intron. This results in the production of the active XBP-1 protein, which functions as a transcription factor to induce genes involved in the UPR and ER-associated degradation (ERAD), thereby alleviating ER stress.",
+          "final": "Unconventional cytoplasmic splicing of XBP-1 is an IRE1-mediated intron removal in the cytoplasm under ER stress, producing the active XBP-1 transcription factor that induces UPR genes."
+        },
+        {
+          "id": "q35",
+          "work": "XBP-1 mRNA contains a 26-nucleotide intron within its coding sequence. During conventional splicing in the nucleus, this intron is removed, resulting in a shorter mRNA that encodes the mature protein. However, under ER stress, the mRNA is not exported to the nucleus and instead undergoes unconventional splicing in the cytoplasm by the IRE1 enzyme, which excises the intron. Since the intron is 26 nucleotides long, removing it from the mRNA results in a final mRNA product that is 26 nucleotides shorter than the unspliced version. Consequently, the PCR products derived from the unspliced and spliced forms of XBP-1 differ in size by exactly 26 nucleotides.",
+          "final": "The XBP-1 unspliced mRNA contains a 26-nucleotide intron that is removed by cytoplasmic splicing during ER stress, resulting in a 26-nucleotide size difference between the unspliced and spliced PCR products."
+        }
+      ]
+    }
+  ]
+}
