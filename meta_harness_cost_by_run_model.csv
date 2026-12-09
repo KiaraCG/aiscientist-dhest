@@ -1,0 +1,6 @@
+meta_run,model,model_short,num_rows,total_output_tokens,total_output_cost
+run1,RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,600,11015,0.0006278550000000001
+run1_test,RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,120,1581,9.011700000000002e-05
+run2,RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,300,2483,0.00014153100000000002
+run2_test,RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,60,60,3.4200000000000003e-06
+test,RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,20,3023,0.00017231100000000002
