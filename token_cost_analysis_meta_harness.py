@@ -36,7 +36,7 @@ MODEL_CONFIG: dict[str, dict[str, Any]] = {
 }
 
 # Directory containing meta runs (e.g., run1, run1_test, run2, run2_test, test)
-OUTPUT_DIR = Path("./meta-runs")
+OUTPUT_DIR = Path("./meta_runs")
 
 
 def resolve_model_key(raw_model: str | None, context_hint: str) -> str | None:
