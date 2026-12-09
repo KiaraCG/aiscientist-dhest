@@ -1,0 +1,5 @@
+model,model_short,num_questions,total_turns,valid_json_rate,total_output_tokens,mean_tokens_per_question,p95_tokens_per_question,total_output_cost,mean_cost_per_question
+SwissAI-Research/Qwen/Qwen3.8-27B,Qwen3.8-27B,213,735,100.0,592000,2779.342723004695,6166.999999999999,0.2989008,0.0014032901408450706
+CSCS-Inference/swiss-ai/Apertus-v1.5-70B,Apertus-v1.5-70B,213,220,100.0,210145,986.5962441314554,3584.5999999999967,0.040894217,0.0001919916291079812
+CSCS-Inference/google/gemma-4-31B-it,Gemma-4,213,476,100.0,386557,1814.8215962441313,5220.999999999998,0.026285876000000003,0.00012340786854460095
+RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,213,493,100.0,201853,947.6666666666666,2192.199999999998,0.011505621,5.4017e-05

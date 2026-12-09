@@ -1,0 +1,5 @@
+mad_combination,num_turns,num_questions,total_output_tokens,mean_tokens_per_turn,total_output_cost
+gemma-apertus-qwen,1164,66,194104,166.75601374570448,0.057025264000000006
+deepseek-apertus-qwen,1160,66,179421,154.67327586206898,0.019241998599999997
+deepseek-gemma-apertus,1162,66,139561,120.10413080895009,0.0186856924
+deepseek-gemma-qwen,1164,66,125782,108.06013745704468,0.007532717

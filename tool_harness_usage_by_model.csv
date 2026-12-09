@@ -1,0 +1,5 @@
+model,model_short,num_questions,questions_with_tools,tool_usage_rate_pct,total_tool_calls,mean_tool_calls_per_q,mean_tool_calls_when_used,max_tool_calls_per_q,mean_turns_per_q,tool_call_tokens,tool_call_cost
+SwissAI-Research/Qwen/Qwen3.8-27B,Qwen3.8-27B,213,203,95.3,471,2.211267605633803,2.3201970443349755,5,3.4507042253521125,400225,0.2020736025
+CSCS-Inference/google/gemma-4-31B-it,Gemma-4,213,136,63.8,335,1.5727699530516432,2.463235294117647,5,2.2347417840375585,90295,0.00614006
+RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,213,176,82.6,269,1.2629107981220657,1.5284090909090908,4,2.3145539906103285,95053,0.005418021
+CSCS-Inference/swiss-ai/Apertus-v1.5-70B,Apertus-v1.5-70B,213,1,0.5,1,0.004694835680751174,1.0,1,1.0328638497652582,87,1.69302e-05

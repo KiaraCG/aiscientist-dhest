@@ -1,0 +1,10 @@
+{
+  "accuracy": 50.0,
+  "per_exam": {
+    "2017_autumn": 56.0,
+    "2020_autumn": 44.0
+  },
+  "n": 50,
+  "errors": 7,
+  "calls_per_question": 1.0
+}

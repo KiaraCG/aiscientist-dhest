@@ -1,0 +1,1 @@
+Most failures still produced a confident letter, so indiscriminate voting or extra reasoning risks overturning correct answers. This harness preserves the direct DeepSeek answer unless a silent recheck and two fresh derivations unanimously support the same alternative, while blank replies receive aggressive recovery because they are guaranteed losses.

@@ -1,0 +1,2 @@
+[finish_reason: stop]
+Earlier ensembles often replaced correct DeepSeek answers, so the direct response remains the prior. This harness permits an override only when a fresh DeepSeek derivation, Qwen, and a blind Apertus solver unanimously select the same alternative; missing or unextractable answers receive separate high-budget and multi-model recovery.
