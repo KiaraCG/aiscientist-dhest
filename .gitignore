@@ -3,3 +3,4 @@ data/
 .idea
 meta_runs/
 .venv/
+processed-data/

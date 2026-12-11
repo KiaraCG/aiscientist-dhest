@@ -1,9 +1,0 @@
-{
-  "accuracy": 71.7,
-  "per_exam": {
-    "2021_autumn": 71.7
-  },
-  "n": 60,
-  "errors": 0,
-  "calls_per_question": 2.7
-}

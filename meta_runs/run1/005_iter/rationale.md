@@ -1,1 +1,0 @@
-Extra reasoning and voting have mostly overturned correct DeepSeek answers, while two observed failures produced no usable letter at all. This harness therefore preserves every usable baseline answer and spends additional calls only on empty or extraction failures, using a higher-budget retry, independent fallback consensus, and a deterministic last resort.

@@ -1,1 +1,0 @@
-Generic chain-of-thought and unweighted voting both hurt, so the direct DeepSeek answer should remain a strong prior rather than just another vote. This harness adds independent derivation and Qwen checks, but overturns the prior only after a corroborated audit; conflicts, empty replies, and extraction failures receive targeted fallbacks without exceeding five calls.
