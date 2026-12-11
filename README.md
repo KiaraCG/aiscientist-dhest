@@ -21,15 +21,6 @@ Shared API helpers for the free-text solvers are in `swissai_client.py`. `prompt
 
 Exams are JSON under `data/<course>/`. Figures (when used) sit next to them as `images_merged/` or `images_task_only/`.
 
-**Signals and Systems** (`data/signals-and-systems/`)
-
-- MC: `2017_autumn`, `2019_autumn_mc_only`, `2020_autumn`, `2021_autumn` (plus `dummy_exam`)
-- Free-text: `2018_autumn_freetext`, `2019_autumn_freetext`
-
-**Biological Methods for Engineers** (`data/biological-methods-for-engineers/`)
-
-- Free-text mock: `bme_2025_mock_theory`, `bme_2025_mock_protocols`
-
 MC items use `options` + `answer`. Free-text items use `parts` with `final_answer`, `solution`, and a `rubric`.
 
 ## Models
