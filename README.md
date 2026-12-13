@@ -92,4 +92,4 @@ Offline token/cost scripts (Hugging Face tokenizers + imputed CHF per 1M output 
 They write CSVs such as `token_cost_summary.csv`, `mad_token_cost_summary.csv`, and `tool_harness_token_cost_summary.csv`.
 
 ## Exam-grading
-The exam-grading directory can be found under `grading/`. It extends the (toolkit repository for the DS Lab 2026 course)[https://gitlab.ethz.ch/adevos/command_line_scoring]. 
+The exam-grading directory can be found under `grading/`. It extends the [toolkit repository for the DS Lab 2026 course](https://gitlab.ethz.ch/adevos/command_line_scoring). 
