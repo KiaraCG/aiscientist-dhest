@@ -64,14 +64,15 @@ def infer_mad_combination(file_path: Path, root_dir: Path) -> str:
 
 def resolve_model_key(raw_model: str | None, file_path: Path) -> str | None:
     """Match an agent's model string (or file/folder path) to a configured model key."""
-    candidates_text = f"{raw_model or ''} {file_path}".lower()
+    # The agent's own model string wins; the path is only used if it is missing.
+    # (Folder names such as 'deepseek-gemma-qwen' contain several model aliases.)
+    text = (raw_model or str(file_path)).lower()
     for model_key in MODEL_CONFIG:
-        if model_key.lower() == (raw_model or "").lower():
+        if model_key.lower() == text:
             return model_key
-        aliases = [model_key.split("/")[-1].lower()]
-        if model_key in MODEL_ID:
-            aliases.append(MODEL_ID[model_key].lower())
-        if any(alias in candidates_text for alias in aliases):
+    for model_key in MODEL_CONFIG:
+        aliases = [model_key.split("/")[-1].lower(), MODEL_ID.get(model_key, model_key).lower()]
+        if any(alias in text for alias in aliases):
             return model_key
     return None
 
@@ -231,6 +232,59 @@ def analyze_mad_outputs(
     return turns_df, combo_summary, model_summary, round_agent_summary
 
 
+def latex_table(turns_df: pd.DataFrame) -> str:
+    """Full LaTeX table: your existing columns plus a MAD column."""
+    # Sum over all exam files within a combination, then average over the
+    # combinations the model takes part in, so it is comparable to ONE run.
+    per_run = turns_df.groupby(["model", "mad_combination"])[["output_tokens", "output_cost"]].sum()
+    per_model = per_run.groupby("model").mean()
+
+    files = turns_df.groupby("mad_combination")["file"].nunique()
+    for combo, n in files.items():
+        if n != 8:
+            print(f"WARNING: {combo} has {n} exam files, expected 8.")
+
+    def chf(x: float) -> str:
+        return f"{x:.4f}" if x < 0.001 else f"{x:.3f}"
+
+    # Existing values (Baseline, Reason-then-answer, Python tool), copied from your table
+    existing = {
+        "Apertus": "7 & 0.001 & 138 & 0.027 & 210 & 0.041",
+        "DeepSeek": "8 & 0.0004 & 124 & 0.007 & 202 & 0.012",
+        "Gemma": "11 & 0.0007 & 161 & 0.011 & 387 & 0.026",
+        "Qwen": "8 & 0.004 & 293 & 0.148 & 592 & 0.299",
+    }
+
+    rows = []
+    for name, old in existing.items():
+        match = [k for k in per_model.index if name.lower() in k.lower()]
+        if match:
+            r = per_model.loc[match[0]]
+            new = f"{r['output_tokens'] / 1000:.0f} & {chf(r['output_cost'])}"
+        else:
+            new = "-- & --"
+        rows.append(f"    {name} & {old} & {new} \\\\")
+
+    return "\n".join(
+        [
+            r"\begin{table}",
+            r"  \caption{Output tokens (thousands) and output cost (CHF) per model and harness, summed over all 8 exam files (S\&S and BME). For multi-agent debate (MAD), values are each model's own output, averaged over the three ensembles it takes part in.}",
+            r"  \label{tab:cost}",
+            r"  \small",
+            r"  \setlength{\tabcolsep}{4pt}",
+            r"  \begin{tabular}{lrrrrrrrr}",
+            r"    \toprule",
+            r"    & \multicolumn{2}{c}{Baseline} & \multicolumn{2}{c}{Reason-then-answer} & \multicolumn{2}{c}{Python tool} & \multicolumn{2}{c}{MAD} \\",
+            r"    Model & tokens & CHF & tokens & CHF & tokens & CHF & tokens & CHF \\",
+            r"    \midrule",
+            *rows,
+            r"    \bottomrule",
+            r"  \end{tabular}",
+            r"\end{table}",
+        ]
+    )
+
+
 if __name__ == "__main__":
     per_turn_df, combo_df, model_df, round_df = analyze_mad_outputs(OUTPUT_DIR)
 
@@ -243,7 +297,18 @@ if __name__ == "__main__":
     print("\n=== MAD Token & Output Cost Summary (By Combination, Round & Agent) ===")
     print(round_df.to_string(index=False))
 
+    # Comparable to the baseline's per-output number: all turns of one exam file summed
+    exam_df = per_turn_df.groupby(["mad_combination", "file"], as_index=False)[
+        ["output_tokens", "output_cost"]
+    ].sum()
+    print("\n=== MAD Mean per Exam File (compare with baseline mean per output) ===")
+    print(exam_df.groupby("mad_combination")[["output_tokens", "output_cost"]].mean().to_string())
+    exam_df.to_csv("mad_token_cost_per_exam.csv", index=False)
+
     per_turn_df.to_csv("mad_token_cost_per_turn.csv", index=False)
     combo_df.to_csv("mad_token_cost_by_combination.csv", index=False)
     model_df.to_csv("mad_token_cost_summary.csv", index=False)
     round_df.to_csv("mad_token_cost_by_round_agent.csv", index=False)
+
+    print("\n=== LaTeX table ===")
+    print(latex_table(per_turn_df))
