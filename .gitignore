@@ -3,4 +3,6 @@ data/
 .idea
 meta_runs/
 .venv/
-processed-data/
+processed-data/*
+!processed-data/multi-agent-debate/
+!processed-data/multi-agent-debate/**

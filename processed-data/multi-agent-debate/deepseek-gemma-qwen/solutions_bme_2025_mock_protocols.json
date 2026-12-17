@@ -1,0 +1,184 @@
+{
+  "examId": "bme_2025_mock_protocols",
+  "examTitle": "Signals & Systems Free-Text Solutions (Final Answer Only, Multi-Agent Debate)",
+  "mode": "final_only",
+  "model": "RCP-AIaaS/openai/gpt-oss-120b",
+  "answers": [
+    {
+      "id": "q1",
+      "parts": [
+        {
+          "id": "q1a",
+          "final": "CHO cells are widely used because (1) as mammalian cells they possess ER‑Golgi machinery that performs human‑like post‑translational modifications, especially complex N‑linked glycosylation, which is essential for the activity and stability of therapeutic proteins, and (2) they can be adapted to grow in suspension in serum‑free, chemically defined media, allowing high‑density, scalable production in bioreactors."
+        },
+        {
+          "id": "q1b",
+          "final": "Trypsin, a serine protease, hydrolyzes peptide bonds (after Lys/Arg) in the extracellular domains of adhesion proteins (integrins, cadherins) and the extracellular‑matrix proteins (e.g., fibronectin, collagen) that anchor the cell to the culture surface; this proteolysis breaks cell‑substrate and cell‑cell contacts, causing the cells to round up and detach into suspension."
+        },
+        {
+          "id": "q1c",
+          "final": "1. If the medium is too cold, cells experience thermal shock: metabolic and enzymatic rates drop, membrane fluidity changes, and attachment/viability are reduced. 2. If the medium is overheated, proteins and growth factors denature and membrane integrity is compromised, leading to heat‑shock damage and cell death."
+        },
+        {
+          "id": "q1d",
+          "final": "Contact inhibition is the density‑dependent arrest of proliferation that occurs when adherent cells form a confluent monolayer and make cell‑cell contacts, triggering signaling (e.g., cadherin/Hippo) that drives cells into G0. Subculturing dilutes the cells onto fresh surfaces, removing the contact‑inhibition signal and supplying fresh nutrients, so the cells re‑enter the cell cycle and avoid premature growth‑arrest (senescence‑like) states."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "parts": [
+        {
+          "id": "q2a",
+          "final": "Coomassie G‑250 exists mainly as a cationic (red) form in the acidic Bradford reagent (λ≈465 nm). Binding to protein – via electrostatic contacts with basic residues and hydrophobic/aromatic interactions – stabilises the anionic (blue) form of the dye, altering its electronic structure and shifting the absorption maximum to ≈595 nm."
+        },
+        {
+          "id": "q2b",
+          "final": "SDS is an anionic detergent; its hydrophobic tail inserts into protein surfaces while its negatively‑charged sulfate head coats the protein, giving it a uniform negative charge. This masks hydrophobic interaction sites and creates strong electrostatic repulsion, denaturing the protein and breaking protein‑protein contacts. Non‑ionic detergents (e.g., Triton X‑100) lack a charged head group, are milder, and mainly solubilise hydrophobic regions without imposing a net charge, so they generally preserve native protein conformation and protein‑protein interactions."
+        },
+        {
+          "id": "q2c",
+          "final": "The 0.2 % Triton X‑100 will cause positive interference in the Bradford assay: it interacts with Coomassie G‑250 (or its micelles bind the dye), increasing the absorbance at 595 nm independent of protein. Consequently the measured A₅₉₅ will be higher than the true protein‑only value, leading to an over‑estimation of protein concentration unless a detergent‑matched blank/standard curve is used."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "parts": [
+        {
+          "id": "q3a",
+          "final": "Boiling in LDS/SDS buffer denatures proteins into linear polypeptides and coats them with SDS, which binds at a roughly constant ratio and gives each protein a uniform negative charge proportional to its mass. This creates a constant charge‑to‑mass ratio and a similar rod‑like shape, so electrophoretic mobility in the polyacrylamide gel depends only on molecular weight (size)."
+        },
+        {
+          "id": "q3b",
+          "final": "The wash steps remove proteins, lipids and other material that bind non‑specifically to the beads or antibody, leaving only the specific antibody–Actin complex. If the washes are too harsh (high salt/detergent, extreme pH or vigorous agitation) the non‑covalent antibody‑antigen interaction is disrupted and Actin is lost, giving low yield. If the washes are too gentle (low stringency, few washes) non‑specific proteins remain, increasing background and producing extra bands in downstream analysis."
+        },
+        {
+          "id": "q3c",
+          "final": "Both lanes contain the same egg‑white proteins, so the bands appear at the same molecular‑weight positions. The 20 µg lane shows roughly four‑times the band intensity of the 5 µg lane; abundant proteins may become saturated or broaden, while low‑abundance proteins that are faint or invisible in the 5 µg lane become detectable in the 20 µg lane."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "parts": [
+        {
+          "id": "q4a",
+          "final": "The poly‑T (oligo‑dT) primer anneals to the 3′ poly‑A tail of eukaryotic mRNA, providing a primer for reverse transcriptase to synthesize cDNA specifically from polyadenylated transcripts."
+        },
+        {
+          "id": "q4b",
+          "final": "CT (cycle threshold) is the PCR cycle at which the fluorescence signal first exceeds a set background threshold. It must be taken in the exponential phase because only then is the amplification efficiency constant, making CT linearly related to the logarithm of the initial template amount."
+        },
+        {
+          "id": "q4c",
+          "final": "A CT that is 3 cycles lower indicates higher GRP94 mRNA levels; assuming ~100 % efficiency this corresponds to an ≈ 8‑fold up‑regulation in the tunicamycin‑treated sample versus DMSO control."
+        },
+        {
+          "id": "q4d",
+          "final": "Normalization to a housekeeping gene (e.g., PABPN1 or GAPDH) corrects for sample‑to‑sample variations in RNA amount, quality, reverse‑transcription efficiency and pipetting, ensuring that changes in GRP94 CT reflect true biological differences."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "parts": [
+        {
+          "id": "q5a",
+          "final": "A 2.5 % agarose gel has smaller pores, giving higher resolution needed to separate the spliced and unspliced XBP‑1 PCR products that differ by only ~26 bp."
+        },
+        {
+          "id": "q5b",
+          "final": "Biological explanations: (1) Tunicamycin did not induce sufficient ER stress/IRE1 activation, so only the unspliced XBP‑1 band is present. (2) Splicing was complete (or the unspliced transcript was degraded), leaving only the spliced XBP‑1 band.  \nTechnical explanations: (1) The gel concentration or run conditions were inadequate, so the ~26 bp size difference could not be resolved and the two products migrated as one band. (2) PCR primers or conditions were biased/ specific for one isoform, or one product failed to amplify/detect, resulting in a single band."
+        },
+        {
+          "id": "q5c",
+          "final": "Loading dye adds a dense agent (e.g., glycerol or sucrose) so the sample sinks and stays in the well, and contains colored tracking dyes that migrate at known rates, allowing visual monitoring of the run and preventing the DNA from running off the gel."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "parts": [
+        {
+          "id": "q6a",
+          "final": "Compute ΔCT for each sample (ΔCT = CT(GRP94) − CT(PABPN1)). Then compute ΔΔCT as the difference between the treated and control ΔCT values (ΔΔCT = ΔCT_tunicamycin − ΔCT_DMSO). The fold‑change in GRP94 expression is given conceptually by 2^{−ΔΔCT}."
+        },
+        {
+          "id": "q6b",
+          "final": "Check that the housekeeping gene’s CT is unchanged across conditions; here PABPN1 shows only a 0.1‑cycle difference (20.0 vs 20.1), which is within normal qPCR variability, indicating it is a valid reference gene."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "parts": [
+        {
+          "id": "q7a",
+          "final": "The upper band is the unspliced XBP‑1 (XBP‑1u) PCR product (larger fragment); the lower band is the spliced XBP‑1 (XBP‑1s) PCR product (26 nt shorter, smaller fragment)."
+        },
+        {
+          "id": "q7b",
+          "final": "A faint lower band in the DMSO control shows a small amount of XBP‑1s, indicating low‑level basal ER stress (constitutive IRE1α activity) even without tunicamycin."
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "parts": [
+        {
+          "id": "q8a",
+          "final": "Faint extra bands arise because silver staining is extremely sensitive and detects trace contaminants such as (i) proteins that bind nonspecifically to the antibody or to the bead matrix, (ii) genuine interaction partners that co‑precipitate with the 42 kDa target, and (iii) leached antibody fragments (heavy‑chain ≈50 kDa, light‑chain ≈25 kDa) or degradation products."
+        },
+        {
+          "id": "q8b",
+          "final": "1) Increase wash stringency (e.g., higher NaCl concentration and/or add a mild detergent) to remove weakly bound contaminants. 2) Pre‑clear the lysate with beads alone (or control IgG) before the IP to eliminate proteins that bind nonspecifically to the matrix."
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "parts": [
+        {
+          "id": "q9a",
+          "final": "1. Over‑trypsinization – cells were exposed to trypsin too long or at too high a concentration, degrading integrins needed for adhesion. Correction: use the minimal trypsin concentration and time, monitor detachment microscopically, and neutralize immediately with serum‑containing medium. 2. Improper culture surface – plating onto non‑tissue‑culture‑treated plastic or a vessel lacking the required ECM coating. Correction: use TC‑treated flasks or freshly coat the surface with collagen, fibronectin, poly‑L‑lysine, etc., before seeding."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "parts": [
+        {
+          "id": "q10a",
+          "final": "1) Non‑specific amplification (e.g., primer‑dimer formation or off‑target product). 2) Genomic DNA (or other template) contamination that yields a second amplicon of different length/GC content."
+        },
+        {
+          "id": "q10b",
+          "final": "Run the PCR product on an agarose gel and verify that only a single band of the expected size is present."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "parts": [
+        {
+          "id": "q11a",
+          "final": "1. Antibody/Bead issue – the anti‑actin antibody is inactive or not properly coupled to the beads, so actin is not captured.  \n2. Lysate issue – actin remains insoluble or is degraded (e.g., insufficient detergent or protease activity), so it is absent from the soluble lysate used for IP.  \n3. Wash/Elution issue – the elution conditions are inadequate (wrong pH, insufficient denaturant or incubation time), leaving actin bound to the beads and giving no band in the eluate."
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "parts": [
+        {
+          "id": "q12a",
+          "final": "iNeurons are cryopreserved in DMSO‑containing media. Rapid thawing limits the time cells spend in the sub‑zero “danger zone” where ice recrystallization and osmotic shock occur and also limits exposure to DMSO, which becomes cytotoxic as temperature rises. Gentle handling avoids shear stress and physical damage to the fragile neuronal membranes and processes."
+        },
+        {
+          "id": "q12b",
+          "final": "Calcein AM is lipophilic and enters live cells; intracellular esterases hydrolyze its AM esters to produce calcein, a charged green‑fluorescent molecule that cannot cross the intact membrane and therefore accumulates. Ethidium homodimer is charged and membrane‑impermeant; in dead cells with compromised membranes it diffuses in, intercalates into nucleic acids, and its fluorescence is strongly enhanced, yielding red emission."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "examId": "bme_2025_mock_theory",
+  "examTitle": "Signals & Systems Free-Text Solutions (Final Answer Only, Multi-Agent Debate)",
+  "mode": "final_only",
+  "model": "RCP-AIaaS/openai/gpt-oss-120b",
+  "answers": [
+    {
+      "id": "l01",
+      "parts": [
+        {
+          "id": "q1",
+          "final": "A laboratory notebook must serve as a permanent, chronological, and verifiable record of all procedures, observations, and results so that experiments can be reproduced, audited, and legally defended. Even seemingly trivial details (e.g., slight colour changes, timing, temperature fluctuations, minor contaminations) are recorded because they can later provide the only clues for troubleshooting, explain unexpected outcomes, establish priority, or satisfy regulatory traceability."
+        },
+        {
+          "id": "q2",
+          "final": "Primary cells are taken directly from tissue, retain a tissue‑specific phenotype and have a finite proliferative lifespan; continuous cell lines are immortalized (by mutation, transformation or viral insertion) and can be passaged indefinitely. Primary cells enter senescence because each division shortens telomeres; when telomeres reach a critical length they trigger a DNA‑damage response that activates tumor‑suppressor pathways (e.g., p53/p21, p16/Rb) and causes permanent cell‑cycle arrest."
+        },
+        {
+          "id": "q3",
+          "final": "CHO cells are preferred in biotechnology because they grow robustly (including in suspension), are easy to engineer, and produce recombinant proteins with human‑like post‑translational modifications, especially glycosylation. They are normally cultured in serum‑free, chemically defined CHO‑specific media (e.g., CD CHO, CHO‑S‑SFM II); serum‑containing media such as DMEM/F12 are only used for legacy or small‑scale work."
+        },
+        {
+          "id": "q4",
+          "final": "A Class II Biosafety Cabinet provides simultaneous personnel, product, and environmental protection by using an inward‑air curtain at the front opening, HEPA‑filtered down‑flow over the work surface, and HEPA‑filtered exhaust (partial‑recirculation). Materials are sprayed with 70 % ethanol before entry because this concentration optimally penetrates microbial membranes and denatures proteins, effectively disinfecting surfaces and preventing contamination of the sterile workspace."
+        },
+        {
+          "id": "q5",
+          "final": "Molarity (M) = moles of solute / litre of solution (mol L⁻¹). Percentage solutions express concentration per 100 parts: % w/v = grams of solute per 100 mL of solution; % v/v = millilitres of liquid solute per 100 mL of solution. Molarity quantifies chemical amount, whereas % w/v or % v/v are mass‑/volume‑ratio measures that do not directly give the number of moles."
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "parts": [
+        {
+          "id": "q6",
+          "final": "Ionic detergents have charged head groups; they denature proteins by disrupting ionic and hydrophobic interactions and impart a net charge. Non‑ionic detergents have uncharged head groups; they solubilize membranes while preserving native protein structure and activity."
+        },
+        {
+          "id": "q7",
+          "final": "EDTA chelates divalent cations (e.g., Mg²⁺, Ca²⁺), thereby inhibiting metalloproteases and nucleases, preventing cation‑dependent aggregation or interactions, and protecting proteins during lysis."
+        },
+        {
+          "id": "q8",
+          "final": "The Bradford assay uses Coomassie Brilliant Blue G‑250; protein binding shifts the dye from a red/cationic form to a blue/anionic form, increasing absorbance at ~595 nm. The absorbance change is proportional to protein concentration."
+        },
+        {
+          "id": "q9",
+          "final": "SDS denatures proteins and coats them with a uniform negative charge proportional to mass, giving a constant charge‑to‑mass ratio. In SDS‑PAGE the gel acts as a molecular sieve, so proteins migrate toward the anode at rates determined solely by their size (smaller = faster)."
+        },
+        {
+          "id": "q10",
+          "final": "The antibody (or a secondary) is biotinylated; its high‑affinity binding to streptavidin‑coated magnetic beads anchors the antibody‑antigen complex, allowing magnetic capture, washing, and isolation of the target protein."
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "parts": [
+        {
+          "id": "q11",
+          "final": "Non‑Homologous End Joining (NHEJ) and Homology‑Directed Repair (HDR); gene knockout is usually achieved via NHEJ."
+        },
+        {
+          "id": "q12",
+          "final": "ZFNs were the first programmable nucleases: a custom zinc‑finger DNA‑binding domain fused to the nonspecific FokI nuclease created a site‑specific double‑strand break, establishing the modular DNA‑binding‑domain + nuclease paradigm."
+        },
+        {
+          "id": "q13",
+          "final": "Cas9 nuclease protein and a guide RNA (typically a single‑guide RNA, sgRNA)."
+        },
+        {
+          "id": "q14",
+          "final": "A PAM (Protospacer Adjacent Motif) is a short DNA motif (e.g., 5′‑NGG‑3′ for SpCas9) located immediately adjacent to the target site; Cas9 must recognize the PAM to bind, unwind, and cleave the DNA, so without a PAM no activity occurs."
+        },
+        {
+          "id": "q15",
+          "final": "Cas9 creates a blunt double‑strand break that is repaired mainly by the error‑prone NHEJ pathway, which frequently adds or removes a few nucleotides, producing small indels."
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "parts": [
+        {
+          "id": "q16",
+          "final": "Neurons are uniquely polarized cells with dendrites, a soma, and a long axon, and they are electrically excitable, generating and propagating action potentials and communicating via synaptic transmission."
+        },
+        {
+          "id": "q17",
+          "final": "Seeding neurons into PDMS microstructures provides physical confinement and defined geometry that controls cell placement, directs neurite outgrowth, and establishes reproducible network connectivity, mimicking physiological architecture."
+        },
+        {
+          "id": "q18",
+          "final": "Yamanaka showed that forced expression of four transcription factors—Oct4, Sox2, Klf4 and c‑Myc—reprograms adult somatic cells into induced pluripotent stem cells."
+        },
+        {
+          "id": "q19",
+          "final": "Matrigel serves as an extracellular‑matrix (basement‑membrane) scaffold that supplies adhesion sites and biochemical cues, promoting iNeuron attachment, survival, differentiation and neurite outgrowth."
+        },
+        {
+          "id": "q20",
+          "final": "Calcein AM enters cells; live cells’ intracellular esterases cleave it to fluorescent, membrane‑impermeant calcein that is retained, whereas dead cells lack esterase activity or membrane integrity and remain non‑fluorescent."
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "parts": [
+        {
+          "id": "q21",
+          "final": "Because mRNA abundance reflects transcriptional activity, it serves as a direct proxy for the level of gene expression."
+        },
+        {
+          "id": "q22",
+          "final": "Nucleic acids have a strong UV absorption peak at 260 nm; absorbance at this wavelength is proportional to concentration (Beer‑Lambert law), allowing quantification."
+        },
+        {
+          "id": "q23",
+          "final": "The poly‑T primer anneals to the poly‑A tail of eukaryotic mRNA, providing a primer for reverse transcriptase and ensuring that only mRNA is converted into cDNA."
+        },
+        {
+          "id": "q24",
+          "final": "The CT is the PCR cycle number at which the fluorescence signal first exceeds a predefined threshold above background, marking detectable exponential amplification."
+        },
+        {
+          "id": "q25",
+          "final": "Normalization to a housekeeping gene corrects for variations in RNA input, extraction, reverse‑transcription, and PCR efficiency, ensuring that measured differences reflect true biological changes."
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "parts": [
+        {
+          "id": "q26",
+          "final": "Transient transfection delivers DNA/RNA that does not integrate into the genome, so expression is temporary and lost as cells divide; stable transfection integrates the DNA (or maintains a replicating episome) into the host genome, allowing permanent, heritable expression (usually selected for)."
+        },
+        {
+          "id": "q27",
+          "final": "PEI is positively charged, so it electrostatically condenses negatively charged nucleic acids into polyplexes that bind the negatively charged cell membrane, are taken up by endocytosis, and its proton‑sponge buffering causes endosomal rupture, releasing the nucleic acid into the cytoplasm."
+        },
+        {
+          "id": "q28",
+          "final": "Long dsRNA is recognized by mammalian antiviral sensors (e.g., PKR, TLR3, RIG‑I/MDA5), triggering an interferon response that shuts down translation and can induce apoptosis, making it toxic; therefore RNAi experiments use short siRNAs/shRNAs (~21‑23 nt) that are below the length threshold and avoid this nonspecific toxicity."
+        },
+        {
+          "id": "q29",
+          "final": "RISC loads a guide siRNA/miRNA strand, uses it to base‑pair with complementary target mRNA, and the Argonaute component cleaves (or represses) the mRNA, leading to its degradation and gene silencing."
+        },
+        {
+          "id": "q30",
+          "final": "Multi‑well plates provide thousands of separate, addressable wells, allowing parallel, high‑throughput RNAi assays for each gene, which enables automation, low reagent use, and statistical analysis of genome‑wide screens."
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "parts": [
+        {
+          "id": "q31",
+          "final": "DNA carries a net negative charge from its phosphate backbone, so in an electric field it is pulled toward the positive electrode; the gel matrix acts as a molecular sieve, so smaller fragments migrate faster than larger ones."
+        },
+        {
+          "id": "q32",
+          "final": "The choice is set by fragment size and required resolution: agarose gels (large pores) are used for larger DNA (≈100 bp–several kb) in routine separations, whereas polyacrylamide gels (small, tunable pores) give higher resolution for small fragments (≈10–1000 bp) and can be run under denaturing conditions."
+        },
+        {
+          "id": "q33",
+          "final": "Tunicamycin inhibits the ER enzyme UDP‑N‑acetylglucosamine:dolichol‑phosphate N‑acetylglucosamine‑1‑phosphate transferase (GPT), blocking the first step of N‑linked glycosylation; unglycosylated proteins accumulate and misfold in the ER lumen, triggering ER stress and the unfolded‑protein response."
+        },
+        {
+          "id": "q34",
+          "final": "Unconventional cytoplasmic splicing of XBP‑1 is IRE1α‑mediated removal of a 26‑nt intron from XBP‑1 mRNA in the cytoplasm; the resulting frameshift converts the short, unstable XBP‑1u protein into the stable, active transcription factor XBP‑1s that drives UPR gene expression."
+        },
+        {
+          "id": "q35",
+          "final": "Because PCR primers flank the 26‑nt intron, the unspliced amplicon retains this intron while the spliced amplicon does not, making the unspliced product 26 nucleotides longer."
+        }
+      ]
+    }
+  ]
+}
